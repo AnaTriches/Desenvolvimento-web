@@ -78,7 +78,7 @@ const handler: Handler = async (event: HandlerEvent) => {
     await transporter.sendMail({
       from: `<${process.env.SMTP_USER}>`,
       replyTo: email,
-      to: process.env.CONTACT_EMAIL,  //sandro.ramos@prof.unipar.br
+      to: process.env.CONTACT_EMAIL,  
       subject: "[The Nail Lounge] Nova mensagem Landing Page",
       text: message,
       html: `
